@@ -91,7 +91,7 @@ export default function LandingPage() {
         <Divider />
         <FAQ />
         <Divider />
-        <Contact />
+        {/* <Contact /> */}
         <Divider />
         <Footer />
       </Box>

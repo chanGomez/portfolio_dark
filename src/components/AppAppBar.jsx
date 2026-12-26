@@ -116,7 +116,7 @@ function AppAppBar({ mode, toggleColorMode }) {
                     Gallery
                   </Typography>
                 </MenuItem>
-                <MenuItem
+                {/* <MenuItem
                   onClick={() => scrollToSection("contact")}
                   className="menuItem"
                   sx={{ py: "6px", px: "20px" }}
@@ -124,7 +124,7 @@ function AppAppBar({ mode, toggleColorMode }) {
                   <Typography variant="subtitle1" color="text.primary">
                     Contact
                   </Typography>
-                </MenuItem>
+                </MenuItem> */}
                 <MenuItem
                   onClick={() => scrollToSection("faq")}
                   className="menuItem"
